@@ -39,8 +39,12 @@ export default function PrivacyPage() {
             <li>No advertising pixels.</li>
           </ul>
           <p>
-            Questions about the app itself, including how customer data is handled inside Furniture
-            OS, are answered on your first call with us. Use the demo form to reach the team.
+            The{" "}
+            <a href="https://app.furniturepos.com/.well-known/privacy-policy.html">
+              Furniture OS product privacy policy
+            </a>{" "}
+            explains how the web app and staff app handle personal information. For privacy requests,
+            email <a href="mailto:support@furniturepos.com">support@furniturepos.com</a>.
           </p>
         </div>
       </main>
