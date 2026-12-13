@@ -20,6 +20,9 @@ export function SiteFooter() {
           <Link href="/privacy" className="hover:text-foreground">
             Privacy
           </Link>
+          <Link href="/support" className="hover:text-foreground">
+            Support
+          </Link>
           <a href={APP_LOGIN_URL} className="hover:text-foreground">
             Log in
           </a>
